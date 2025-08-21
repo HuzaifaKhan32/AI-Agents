@@ -11,4 +11,4 @@ customer_support/.env
 # Virtual environments
 assignment_convert_static_instructions_into_dynamic_instruction/.venv
 assignment_Implement_output_guardrail_functionality/.venv
-customer_support/.venv
+customer_support_agent/.venv
